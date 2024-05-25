@@ -1,1 +1,17 @@
-<a href="" class="bg-white/10 hover:bg-white/25 px-3 py-1 rounded-xl text-2xs font-bold transition-colors duration-150">{{ $slot }}</a>
+@props([
+	'size' => 'base'
+])
+
+@php
+	$classes = 'bg-white/10 hover:bg-white/25 font-bold transition-colors duration-150';
+
+	if ($size === 'base') {
+		$classes .= ' px-5 py-2 text-sm rounded-2xl';
+	}
+
+	if ($size === 'small') {
+		$classes .= ' px-3 py-1 text-2xs rounded-xl';
+	}
+@endphp
+
+<a href="" class="{{ $classes }}">{{ $slot }}</a>

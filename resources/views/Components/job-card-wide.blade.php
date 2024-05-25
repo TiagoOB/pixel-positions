@@ -1,4 +1,4 @@
-<div class="p-4 bg-white/5 rounded-xl flex gap-x-6">
+<x-panel class="flex gap-x-6">
    <div>
       <x-employer-logo></x-employer-logo>
    </div>
@@ -12,7 +12,7 @@
    </div>
 
    <div>
-      <x-tag>Tag</x-tag>
-      <x-tag>Tag</x-tag>
+      <x-tag size="small">Tag</x-tag>
+      <x-tag size="small">Tag</x-tag>
    </div>
-</div>
+</x-panel>
