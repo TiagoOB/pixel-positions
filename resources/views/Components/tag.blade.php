@@ -1,4 +1,5 @@
 @props([
+	'tag',
 	'size' => 'base'
 ])
 
@@ -14,4 +15,4 @@
 	}
 @endphp
 
-<a href="" class="{{ $classes }}">{{ $slot }}</a>
+<a href="/tags/{{ strtolower($tag->name) }}" class="{{ $classes }}">{{ $slot }}</a>
