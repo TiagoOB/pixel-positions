@@ -32,7 +32,7 @@
          </div>
          
 			@auth
-				<div class="flex space-x-3 font-bold">
+				<div class="flex font-bold">
 					<a href="/jobs/create">Post a Job</a>
 
 					<x-forms.divider-vertical />
@@ -47,8 +47,11 @@
 			@endauth
 
 			@guest
-			<div class="space-x-6 font-bold">
+			<div class="flex font-bold">
             <a href="/login">Log In</a>
+
+				<x-forms.divider-vertical />
+
             <a href="/register">Sign Up</a>
          </div>
 			@endguest
