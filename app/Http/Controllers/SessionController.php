@@ -29,7 +29,7 @@ class SessionController extends Controller
 	 */
 	public function store(Request $request)
 	{
-		$attributes = request()->validate([
+		$attributes = $request->validate([
 			'email' => ['required', 'email'],
 			'password' => ['required']
 		]);
@@ -72,7 +72,7 @@ class SessionController extends Controller
 	/**
 	 * Remove the specified resource from storage.
 	 */
-	public function destroy(string $id)
+	public function destroy()
 	{
 		Auth::logout();
 
